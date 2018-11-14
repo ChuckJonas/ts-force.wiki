@@ -23,5 +23,4 @@ for(let i = 0; i < results.length; i++){
     }
 }
 ```
-
-## Next [Error Handling](https://github.com/ChuckJonas/ts-force/wiki/Error-Handling)
+## Next [Working with Custom Endpoints](https://github.com/ChuckJonas/ts-force/wiki/Custom-Endpoints)
