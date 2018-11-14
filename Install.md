@@ -3,7 +3,7 @@
 For this tutorial, we will be using [sfdx-cli](https://developer.salesforce.com/tools/sfdxcli).  Before you start, make please install sfdx-cli and authenticate a "throwaway" org.
 
 
-## create new project & install dependencies
+## New ts project & install dependencies
 
 1. create a new typescript project. (You can clone this if you want one already configured with vscode debugging `git clone https://github.com/ChuckJonas/ts-scratch-paper.git ts-force-tutorial`).
 2. cd into dir
