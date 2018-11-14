@@ -13,4 +13,4 @@ Each generated class contains a static `retrieve` method that makes it simple to
 
 Add and run the following code (if you don't have any contacts in your org, create some test data to work with).
 
-Next: [Building SOQL Queries](https://github.com/ChuckJonas/ts-force/wiki/Building_SOQL_Queries)
+Next: [Building SOQL Queries](https://github.com/ChuckJonas/ts-force/wiki/Building-SOQL-Queries)
