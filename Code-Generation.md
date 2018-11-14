@@ -1,0 +1,44 @@
+
+While some aspects of ts-force can be used without it, the real value of this libraries comes from generated classes.
+
+1. `npm install ts-force-gen -d`.  This is a dev tool that allow class generation
+2. create a file in the root call `ts-force-config.json`
+3. Add the following:
+
+```json
+{
+  "auth": {
+    "username": "SET_THIS_TO_DX_USER"
+  },
+  "sObjects": [
+      "Account",
+      "Contact",
+      "User"
+    ],
+  "outPath": "./src/generated/sobs.ts"
+}
+```
+
+For `username`, you will need to use a sfdx-cli authorized user of a developer or scratch org which you can muck up (see [ts-force-gen readme](https://github.com/ChuckJonas/ts-force-gen) for other authentication & command line options).
+
+1. run `npx ts-force-gen -j ts-force-config.json`. Using [npx](https://www.npmjs.com/package/npx) is preferred to ensure compatibility between ts-force & ts-force gen.
+2. Look at `./src/generated/sobs.ts` and scan over what has been created.  You'll see an interface and class for each SObject. Notice that the properties have all been 'prettified' to [javascript standard naming conventions](https://www.w3schools.com/js/js_conventions.asp).
+3. Open your dev org.  On Account, create a new text field with API name of `Name` (EG: `Name__c` once created)
+4. run `ts-force-gen -j ts-force-config.json` again
+5. Open `./src/generated/sobs.ts`.  Note the error: `Duplicate identifier 'name'.`
+
+In this case, the auto-mapping is in conflict with the standard name field.  You can override the auto-mapping by replacing 'Account' literal string with:
+
+```json
+{
+  "apiName": "Account",
+  "fieldMappings": [
+    {
+      "apiName" : "Name__c",
+      "propName": "nameCustom"
+    }
+  ]
+}
+```
+
+1. Run the generate cmd again and you'll now see that `Name__c` has been mapped to `nameCustom`.
