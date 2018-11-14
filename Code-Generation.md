@@ -42,3 +42,5 @@ In this case, the auto-mapping is in conflict with the standard name field.  You
 ```
 
 1. Run the generate cmd again and you'll now see that `Name__c` has been mapped to `nameCustom`.
+
+Next: [Authentication](https://github.com/ChuckJonas/ts-force/wiki/Authentication)
