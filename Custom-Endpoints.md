@@ -38,6 +38,7 @@ let data = (await new Rest().request.post<SObject>(
     { acc: sfSob }
 )).data;
 const retAcc = Account.fromSFObject(data);
+console.log(retAcc.id, retAcc.contacts.length);
 ```
 
 Notice how...
