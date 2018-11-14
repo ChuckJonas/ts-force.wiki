@@ -1,7 +1,7 @@
 
-While some aspects of ts-force can be used without it, the real value of this libraries comes from generated classes.
+While some aspects of ts-force can be used without it, the real value of this libraries comes from generated classes.  The code generation command has been split out to the [ts-force-gen](https://github.com/ChuckJonas/ts-force-gen) package so that it can easily be excluded from production builds.
 
-1. `npm install ts-force-gen -d`.  This is a dev tool that allow class generation
+1. `npm install ts-force-gen -d`. **NOTE:** Your installed version of `ts-force-gen` should ALWAYS match your `ts-force` Major and Minor version (EG: `2.0.x`).
 2. create a file in the root call `ts-force-config.json`
 3. Add the following:
 
