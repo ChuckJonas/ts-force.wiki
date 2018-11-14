@@ -1,4 +1,4 @@
-[Getting Started Tutorial](https://github.com/ChuckJonas/ts-force/wiki/Getting-Started-Tutorial)
+[Getting Started Tutorial](https://github.com/ChuckJonas/ts-force/wiki/home)
 - [Install](https://github.com/ChuckJonas/ts-force/wiki/Install)
 - [Code Generation](https://github.com/ChuckJonas/ts-force/wiki/Code-Generation)
 - [Authentication](https://github.com/ChuckJonas/ts-force/wiki/Authentication)
