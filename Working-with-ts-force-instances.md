@@ -80,4 +80,4 @@ for(let i = 0; i < results.length; i++){
 }
 ```
 
-Next [Error Handling](asda)
+## Next [Error Handling](https://github.com/ChuckJonas/ts-force/wiki/Error-Handling)
