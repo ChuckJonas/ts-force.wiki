@@ -4,7 +4,7 @@
 - [Authentication](https://github.com/ChuckJonas/ts-force/wiki/Authentication)
 - [Retrieving Data](https://github.com/ChuckJonas/ts-force/wiki/Retrieving-Data)
   - [Building SOQL Queries](https://github.com/ChuckJonas/ts-force/wiki/Building-SOQL-Queries)
-- [`ts-force` objects](https://github.com/ChuckJonas/ts-force/wiki/Working-with-ts-force-instances)
+- [`ts-force` objects](https://github.com/ChuckJonas/ts-force/wiki/Working-with-ts-force-Objects)
   - [Bulk Rest (composite collections)](https://github.com/ChuckJonas/ts-force/wiki/Bulk)
   - [Working with Custom Endpoints](https://github.com/ChuckJonas/ts-force/wiki/Custom-Endpoints)
 - [Error Handling](https://github.com/ChuckJonas/ts-force/wiki/Error-Handling)
