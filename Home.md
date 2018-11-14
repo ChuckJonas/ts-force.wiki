@@ -6,6 +6,8 @@ It will cover the most common use cases you will encounter and provide code exam
 
 ## Prerequisites
 
-For this tutorial, we will be using [sfdx-cli](https://developer.salesforce.com/tools/sfdxcli).  Before you start, make please install sfdx-cli and authenticate a "throwaway" org.  You will need to have basic understanding how how to create org meta-data (fields & classes(
+1. [sfdx-cli](https://developer.salesforce.com/tools/sfdxcli) installed:  will be used for authenication  
+2. A "throwaway" org salesforce org.  
+3. basic understanding how how to create org meta-data (fields & classes)
 
 ## Next: [Installation](https://github.com/ChuckJonas/ts-force/wiki/Install)
