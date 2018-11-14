@@ -8,7 +8,7 @@ However, we can call these custom endpoints using `ts-force` and often even use 
 
 1. Login to your org and add a new apex class called `RestServiceTesting` :
 
-```
+```apex
 @RestResource(urlMapping='/myservice')
 global with sharing class RestServiceTesting {
     @HttpPost
