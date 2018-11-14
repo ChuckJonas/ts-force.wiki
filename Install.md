@@ -11,4 +11,4 @@ For this tutorial, we will be using [sfdx-cli](https://developer.salesforce.com/
 4. `npm install ts-force -S`
 5. `npm install ts-force-gen -d`
 
-Next: [Code Generation](https://github.com/ChuckJonas/ts-force/wiki/Code_Generation)
+Next: [Code Generation](https://github.com/ChuckJonas/ts-force/wiki/Code-Generation)
