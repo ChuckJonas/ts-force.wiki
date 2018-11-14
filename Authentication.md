@@ -28,4 +28,4 @@ The above snippet uses `sfdx-cli` to get the `accessToken` & `instanceUrl` for y
 
 The configuration is passes it to `setDefaultConfig`, which creates a connection which will be used by default. (see [readme for using with multiple connections](https://github.com/ChuckJonas/ts-force#multiple-connections)).
 
-Next: [Retrieving Data](https://github.com/ChuckJonas/ts-force/wiki/Retrieving-Data)
+## Next: [Retrieving Data](https://github.com/ChuckJonas/ts-force/wiki/Retrieving-Data)
