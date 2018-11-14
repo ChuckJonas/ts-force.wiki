@@ -1,7 +1,3 @@
-## Prerequisites
-
-For this tutorial, we will be using [sfdx-cli](https://developer.salesforce.com/tools/sfdxcli).  Before you start, make please install sfdx-cli and authenticate a "throwaway" org.
-
 
 ## Setup `ts` Project & Install Dependencies
 
