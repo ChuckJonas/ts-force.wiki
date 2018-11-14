@@ -134,4 +134,4 @@ let filteredAccounts = await Account.retrieve((fields) => {
 
 For more details on building queries, see [this readme](https://github.com/ChuckJonas/ts-force/blob/master/docs/query-builder.md).
 
-## Next: [Working with `ts-force` instances](https://github.com/ChuckJonas/ts-force/wiki/Working-with-ts-force-instances)
+## Next: [Working with `ts-force` instances](https://github.com/ChuckJonas/ts-force/wiki/Working-with-ts-force-Objects)
