@@ -27,3 +27,5 @@ setDefaultConfig({
 The above snippet uses `sfdx-cli` to get the `accessToken` & `instanceUrl` for your dev org user.  In a real app, you would typically get these values from [oAuth or Visualforce getSessionId](https://github.com/ChuckJonas/ts-force#getting-an-access-token).
 
 The configuration is passes it to `setDefaultConfig`, which creates a connection which will be used by default. (see [readme for using with multiple connections](https://github.com/ChuckJonas/ts-force#multiple-connections)).
+
+Next: [Retrieving Data](https://github.com/ChuckJonas/ts-force/wiki/Retrieving-Data)
