@@ -1,7 +1,7 @@
 Before we can use our generated classes, we must first authenticate a connection to salesforce.
 
-1. create/open a new file `./src/index.ts`
-2. add these imports:
+1. Create/open a new file `./src/index.ts`
+2. Add these imports:
 
 ```typescript
 import * as child_process from 'child_process'
@@ -9,7 +9,7 @@ import {setDefaultConfig} from 'ts-force'
 import { Account, Contact } from './generated'
 ```
 
-1. add the following code:
+1. Add the following code:
 
 ```typescript
 // MAKE SURE TO UPDATE 'SET_THIS' to your dev org user
