@@ -51,7 +51,7 @@ await contact2.insert();
 console.log('contact2:',contact2.id);
 ```
 
-NOTE: When executing DML on a record with children, the children ARE NOT included in the request!
+> NOTE: When executing DML on a record with children, the children ARE NOT included in the request!
 
 
 ## Next [Bulk](https://github.com/ChuckJonas/ts-force/wiki/Bulk)
