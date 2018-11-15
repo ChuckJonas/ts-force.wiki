@@ -6,7 +6,7 @@ Before we can use our generated classes, we must first authenticate a connection
 ```typescript
 import * as child_process from 'child_process'
 import {setDefaultConfig} from 'ts-force'
-import { Account, Contact } from './generated/sobs'
+import { Account, Contact } from './generated'
 ```
 
 1. add the following code:
