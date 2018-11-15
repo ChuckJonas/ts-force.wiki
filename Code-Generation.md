@@ -16,9 +16,11 @@ While some aspects of ts-force can be used without it, the real value of this li
       "Contact",
       "User"
     ],
-  "outPath": "./src/generated/sobs.ts"
+  "outPath": "./src/generated"
 }
 ```
+
+_NOTE:_ you can generate the classes to a single file by specifying a `.ts` file extension in `outPath`.
 
 For `username`, you will need to use a sfdx-cli authorized user of a developer or scratch org which you can muck up (see [ts-force-gen readme](https://github.com/ChuckJonas/ts-force-gen) for other authentication & command line options).
 
