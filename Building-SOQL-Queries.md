@@ -15,7 +15,7 @@ console.log(soqlQry); //SELECT Id FROM Account
 
 The first parameter of the `buildQuery` function is the type for the generated SObject that we want to query on.  The second, is a function that takes a [FieldResolver](https://github.com/ChuckJonas/ts-force/blob/master/src/qry/fieldResolver.ts) and must return a [SOQLQueryParams](https://github.com/ChuckJonas/ts-force/blob/master/src/qry/queryBuilder.ts#L32) obj.  You can use the injected `FieldResolver` to map the generated fields back to API names and handles relationships in the context of the root object.
 
-**WARNING:** While "built queries" ensures fields and basic SOQL semantics are correct, it is still possible to generate an invalid query.
+> **WARNING:** While "built queries" ensures fields and basic SOQL semantics are correct, it is still possible to generate an invalid query.
 
 Even better, the `retrieve()` method makes this even easier by allowing us to pass JUST the "builder" function:
 
@@ -130,7 +130,7 @@ let filteredAccounts = await Account.retrieve((fields) => {
 
 4. You can add subQueries by passing SOQL into `subqry`.
 
-**TIP:** You'll notice that you can only select relationship fields on objects that you have pulled down.  If you need to filter on something outside your generated models, you can always just pass a string!
+> TIP: You'll notice that you can only select relationship fields on objects that you have pulled down.  If you need to filter on something outside your generated models, you can always just pass a string!
 
 For more details on building queries, see [this readme](https://github.com/ChuckJonas/ts-force/blob/master/docs/query-builder.md).
 
