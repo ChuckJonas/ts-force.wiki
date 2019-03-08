@@ -94,7 +94,7 @@ This can be solved by checking that the `traversed` property of the `FieldResolv
 
 ```ts
 const contactViewRecursive = (contactFields: FieldResolver<Contact>): string[] => {
-    if(contactFields.traversed.length == 5){
+    if(contactFields.traversed.length == 5){ //max relationships
         return [];
     }
     return [
