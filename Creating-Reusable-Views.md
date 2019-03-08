@@ -87,7 +87,8 @@ const contactViewRecursiveBroken = (contactFields: FieldResolver<Contact>): stri
         ...contactFields.select('email', 'name'),
         ...contactViewRecursiveBroken(contactFields.parent('reportsTo')) //this will break stuff!
     ]
-}```
+}
+```
 
 This can be solved by checking that the `traversed` property of the `FieldResolver` has hit it's limit and exiting:
 
