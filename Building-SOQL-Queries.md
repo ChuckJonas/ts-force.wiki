@@ -1,5 +1,6 @@
-
 Building SOQL queries with es6 template strings isn't too bad (you can even access API names via `Account.FIELDS`), but we can do better!  This library allows you to build "typed" queries:
+
+[QUERY PLAYGROUND](https://stackblitz.com/edit/ts-force-query-playground)
 
 1. Add import `buildQuery` to `ts-force`
 2. Add and run the following code:
