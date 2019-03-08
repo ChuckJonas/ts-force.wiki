@@ -2,7 +2,7 @@ Building SOQL queries with es6 template strings isn't too bad (you can even acce
 
 [QUERY PLAYGROUND](https://stackblitz.com/edit/ts-force-query-playground)
 
-1. Add import `buildQuery` to `ts-force`
+1. `import {buildQuery} from 'ts-force'`
 2. Add and run the following code:
 
 ```typescript
