@@ -3,9 +3,7 @@ A common scenario when working with `SObjects` is the need to query the same dat
 
 ### EXAMPLE
 
-SEE IT LIVE!
-
-https://stackblitz.com/edit/ts-force-query-playground-tjumns?embed=1&file=index.ts
+[LIVE DEMO](https://stackblitz.com/edit/ts-force-query-playground-tjumns)
 
 Say we have a function that takes a Contact and validates that some fields are set correctly:
 
