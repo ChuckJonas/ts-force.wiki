@@ -3,7 +3,7 @@ A common scenario when working with `SObjects` is the need to query the same dat
 
 ### EXAMPLE
 
-[PLAYGROUND DEMO](https://stackblitz.com/edit/ts-force-query-playground-tjumns)
+[PLAYGROUND DEMO](https://stackblitz.com/edit/ts-force-views-example)
 
 Say we have a function that takes a Contact and validates that some fields are set correctly:
 
@@ -77,6 +77,34 @@ await Account.retrieve(accFields => (
 ));
 ```
 
+## Considerations:
+
+1. You need to carefully consider recursion when building views to avoid in a infinite loop:
+
+```ts
+const contactViewRecursiveBroken = (contactFields: FieldResolver<Contact>): string[] => {
+    return [
+        ...contactFields.select('email', 'name'),
+        ...contactViewRecursiveBroken(contactFields.parent('reportsTo')) //this will break stuff!
+    ]
+}```
+
+This can be solved by checking that the `traversed` property of the `FieldResolver` has hit it's limit and exiting:
+
+```ts
+const contactViewRecursive = (contactFields: FieldResolver<Contact>): string[] => {
+    if(contactFields.traversed.length == 5){
+        return [];
+    }
+    return [
+        ...contactFields.select('email', 'name'),
+        ...contactViewRecursive(contactFields.parent('reportsTo')) //this will break stuff!
+    ]
+}
+```
+
+2. Avoid adding Inner Queries to Views as it reduces reusability
+3. Consider performance when creating really large views (especially using views in inner queries)
 
 ## Next: [Working with `ts-force` instances](https://github.com/ChuckJonas/ts-force/wiki/Working-with-ts-force-Objects)
 
