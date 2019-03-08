@@ -1,6 +1,5 @@
 Building SOQL queries with es6 template strings isn't too bad (you can even access API names via `Account.FIELDS`), but we can do better!  This library allows you to build "typed" queries:
 
-[QUERY PLAYGROUND](https://stackblitz.com/edit/ts-force-query-playground)
 
 1. `import {buildQuery} from 'ts-force'`
 2. Add and run the following code:
@@ -13,6 +12,8 @@ let soqlQry = buildQuery(Account, fields => {
 });
 console.log(soqlQry); //SELECT Id FROM Account
 ```
+
+[QUERY PLAYGROUND](https://stackblitz.com/edit/ts-force-query-playground)
 
 The first parameter of the `buildQuery` function is the type for the generated SObject that we want to query on.  The second, is a function that takes a [FieldResolver](https://github.com/ChuckJonas/ts-force/blob/master/src/qry/fieldResolver.ts) and must return a [SOQLQueryParams](https://github.com/ChuckJonas/ts-force/blob/master/src/qry/queryBuilder.ts#L32) obj.  You can use the injected `FieldResolver` to map the generated fields back to API names and handles relationships in the context of the root object.
 
