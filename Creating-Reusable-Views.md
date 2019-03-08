@@ -65,7 +65,7 @@ await Account.retrieve(accFields => (
         select: [
             accFields.subQuery('contacts', cFields => (
                 {
-                    select: contactModel(cFields)
+                    select: contactView(cFields)
                 }
             ))
         ],
