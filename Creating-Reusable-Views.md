@@ -3,6 +3,10 @@ A common scenario when working with `SObjects` is the need to query the same dat
 
 ### EXAMPLE
 
+SEE IT LIVE!
+
+https://stackblitz.com/edit/ts-force-query-playground-tjumns?embed=1&file=index.ts
+
 Say we have a function that takes a Contact and validates that some fields are set correctly:
 
 ```ts
@@ -44,9 +48,10 @@ To be able to reuse the SELECT requirements needed in all these places, we can c
  }
 ```
 
-You can already see how we are benefiting from reusability in the contactView, by ensuring that the User we retrieve for both the `Owner` and `LastModifiedBy` references have the same fields.
+You can already see how we are benefiting from reusability in the `contactView`, by ensuring that the "User" object we retrieve for both the `Owner` and `LastModifiedBy` references have the same fields.
 
-Now we could make a query directly against the views like so:
+
+Now can use our `contactView` in a query directly against it's table like so:
 
 ```ts
 await Contact.retrieve(cFields => (
@@ -57,7 +62,7 @@ await Contact.retrieve(cFields => (
 ));
 ```
 
-Or from a relationship:
+Or even in an inner query:
 
 ```ts
 await Account.retrieve(accFields => (
