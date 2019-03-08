@@ -3,7 +3,7 @@ A common scenario when working with `SObjects` is the need to query the same dat
 
 ### EXAMPLE
 
-[LIVE DEMO](https://stackblitz.com/edit/ts-force-query-playground-tjumns)
+[PLAYGROUND DEMO](https://stackblitz.com/edit/ts-force-query-playground-tjumns)
 
 Say we have a function that takes a Contact and validates that some fields are set correctly:
 
