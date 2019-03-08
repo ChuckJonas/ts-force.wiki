@@ -4,6 +4,7 @@
 - [Authentication](https://github.com/ChuckJonas/ts-force/wiki/Authentication)
 - [Retrieving Data](https://github.com/ChuckJonas/ts-force/wiki/Retrieving-Data)
   - [Building SOQL Queries](https://github.com/ChuckJonas/ts-force/wiki/Building-SOQL-Queries)
+  - [Creating Reusable Views](https://github.com/ChuckJonas/ts-force/wiki/Creating-Reusable-Views)
 - [`ts-force` objects](https://github.com/ChuckJonas/ts-force/wiki/Working-with-ts-force-Objects)
   - [Bulk Rest (composite collections)](https://github.com/ChuckJonas/ts-force/wiki/Bulk)
   - [Working with Custom Endpoints](https://github.com/ChuckJonas/ts-force/wiki/Custom-Endpoints)
