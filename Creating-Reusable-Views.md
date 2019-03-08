@@ -78,6 +78,6 @@ await Account.retrieve(accFields => (
 ```
 
 
-
+## Next: [Working with `ts-force` instances](https://github.com/ChuckJonas/ts-force/wiki/Working-with-ts-force-Objects)
 
 
