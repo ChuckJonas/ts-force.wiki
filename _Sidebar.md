@@ -8,4 +8,5 @@
 - [`ts-force` objects](https://github.com/ChuckJonas/ts-force/wiki/Working-with-ts-force-Objects)
   - [Bulk Rest (composite collections)](https://github.com/ChuckJonas/ts-force/wiki/Bulk)
   - [Working with Custom Endpoints](https://github.com/ChuckJonas/ts-force/wiki/Custom-Endpoints)
+  - [Pick-lists](https://github.com/ChuckJonas/ts-force/wiki/Picklists)
 - [Error Handling](https://github.com/ChuckJonas/ts-force/wiki/Error-Handling)
