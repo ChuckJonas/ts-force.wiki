@@ -19,12 +19,11 @@ These configuration points both the global level, as well as on the individual `
     "sObjects": [
         {
             "apiName": "Account",
-            "generatePicklists": false
-            
+            "enforcePicklistValues": "RESTRICTED"
         },
         {
             "apiName": "Contact",
-            "enforcePicklistValues": "RESTRICTED"
+            "generatePicklists": false  
         }
     ],
     "generatePicklists": true,
@@ -32,7 +31,7 @@ These configuration points both the global level, as well as on the individual `
 }
 ```
 
-In the above example, pick-list enums will be generated for `Contact` because it is set at the global level, but not for `Account` because it is overridden at the object level.
+In the above example, pick-list enums will be generated for `Account` because it is set at the global level, but not for `Contact` because it is overridden at the object level.  `enforcePicklistValues` is also overridden to restricted picklist fields only on `Account`.
 
 ## Usage
 Picklists are generated on a namespace that matches the generate SObject.  The pick-list enums themselves, match the field name
