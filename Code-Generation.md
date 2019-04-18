@@ -40,12 +40,13 @@ In this case, the auto-mapping is in conflict with the standard name field.  You
   "fieldMappings": [
     {
       "apiName" : "Name__c",
+      "className": "MyAccount",
       "propName": "nameCustom"
     }
   ]
 }
 ```
 
-1. Run the generate cmd again and you'll now see that `Name__c` has been mapped to `nameCustom`.
+1. Run the generate cmd again and you'll now see that the generated class is now called `MyAccount` and `Name__c` has been mapped to `nameCustom`.
 
 ## Next: [Authentication](https://github.com/ChuckJonas/ts-force/wiki/Authentication)
