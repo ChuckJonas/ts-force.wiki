@@ -37,10 +37,10 @@ In this case, the auto-mapping is in conflict with the standard name field.  You
 ```json
 {
   "apiName": "Account",
+  "className": "MyAccount",
   "fieldMappings": [
     {
       "apiName" : "Name__c",
-      "className": "MyAccount",
       "propName": "nameCustom"
     }
   ]
