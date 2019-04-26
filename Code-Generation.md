@@ -8,6 +8,7 @@ While some aspects of ts-force can be used without it, the real value of this li
 
 ```json
 {
+   "$schema": "https://raw.githubusercontent.com/ChuckJonas/ts-force/master/ts-force-gen/ts-force-config.schema.json",
   "auth": {
     "username": "SET_THIS_TO_DX_USER"
   },
