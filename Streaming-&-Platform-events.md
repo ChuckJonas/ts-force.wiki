@@ -28,21 +28,20 @@ The `Streaming` class has two "subscribe" methods for listening to push topics:
 **Tip**: Add `PushTopic` to your `ts-force-config` to create topics from code:
 
 ``` typescript
-        topic = new PushTopic({
-            name: 'MyTopic',
-            notifyForOperationCreate: true,
-            description: 'for unit test',
-            apiVersion: DEFAULT_CONFIG.version,
-            query: buildQuery(Account, f => (
-                {
-                    select: [
-                        ...f.select('id', 'name', 'active'),
-                    ],
-                    // where: [{ field: f.select('name'), val: TEST_ACC_NAME }]
-                }
-            ))
-        });
-        await topic.insert();
+let topic = new PushTopic({
+    name: 'MyTopic',
+    notifyForOperationCreate: true,
+    description: 'for unit test',
+    apiVersion: DEFAULT_CONFIG.version,
+    query: buildQuery(Account, f => (
+        {
+            select: [
+                ...f.select('id', 'name', 'active'),
+            ]
+        }
+    ))
+});
+await topic.insert();
 ```
 
 ### Disconnect / Unsubscribing
