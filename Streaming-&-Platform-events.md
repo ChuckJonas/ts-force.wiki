@@ -50,5 +50,5 @@ It is important to call `disconnect()` or `unsubscribe` with you are done:
 
 ``` typescript
 await stream.unsubscribe('MyTopic', 'topic'); //unsubscribes from `/topic/MyTopic`
-await stream.disconnect(); //stop all subscriptions and closes client connection
+await stream.disconnect();                    //unsubscribes from all open subscriptions and closes client connection
 ```
