@@ -11,18 +11,18 @@ The `Streaming` class has two "subscribe" methods for listening to push topics:
 [Live Code Playground](https://stackblitz.com/edit/ts-force-playground-1skajj?file=index.ts)
 
 ``` typescript
-  let stream = new Streaming();
-  await stream.connect();
+let stream = new Streaming();
+await stream.connect();
 
-  // sObject mapping
-  await stream.subscribeToTopicMapped(
-      Account,                      // generated SObject static
-      'MyTopic',                    // topic name to subscribe to
-      e => {                        // on event callback
-          let acc = e.data.sObject;
-          console.log(acc.name);
-      }
-  );
+// sObject mapping
+await stream.subscribeToTopicMapped(
+    Account,                      // generated SObject static
+    'MyTopic',                    // topic name to subscribe to
+    e => {                        // on event callback
+        let acc = e.data.sObject;
+        console.log(acc.name);
+    }
+);
 ```
 
 **Tip**: Add `PushTopic` to your `ts-force-config` to create topics from code:
@@ -49,6 +49,6 @@ await topic.insert();
 It is important to call `disconnect()` or `unsubscribe` with you are done:
 
 ``` typescript
-unsubscribe('MyTopic', 'topic'); //unsubscribes from `/topic/MyTopic`
+await stream.unsubscribe('MyTopic', 'topic'); //unsubscribes from `/topic/MyTopic`
 await stream.disconnect(); //stop all subscriptions and closes client connection
 ```
