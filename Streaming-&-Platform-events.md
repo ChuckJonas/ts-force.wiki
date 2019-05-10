@@ -52,3 +52,12 @@ It is important to call `disconnect()` or `unsubscribe` with you are done:
 await stream.unsubscribe('MyTopic', 'topic'); //unsubscribes from `/topic/MyTopic`
 await stream.disconnect();                    //unsubscribes from all open subscriptions and closes client connection
 ```
+
+
+## Using with Node
+
+We are using the cometd npm package to manage subscriptions.  In order for this libary to run on node, you must polyfill it.
+
+1: `npm install -s cometd-nodejs-client`
+2: Before you attempt to connect your client, run:
+`require('cometd-nodejs-client').adapt();`
