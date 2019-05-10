@@ -1,6 +1,6 @@
 As of 2.4.0, `ts-force` support streaming and platform events, via the new `Streaming` class!
 
-## `PushTopic` Example
+## Push Topics (Steaming API)
 
 The `Streaming` class has two "subscribe" methods for listening to push topics:
 
@@ -44,7 +44,11 @@ let topic = new PushTopic({
 await topic.insert();
 ```
 
-### Disconnect / Unsubscribing
+## Platform Events
+Platform events work similar to `PushTopics` but instead you will can listen using `subscribeToEvent<T>`. Automatic mapping to a Platform event object is not yet supported, but in the meantime you can define the resulting type via the `<T>` parameterized interface.
+
+
+## Disconnect / Unsubscribing
 
 It is important to call `disconnect()` or `unsubscribe` with you are done:
 
@@ -56,7 +60,7 @@ await stream.disconnect();                    //unsubscribes from all open subsc
 
 ## Using with Node
 
-We are using the cometd npm package to manage subscriptions.  In order for this libary to run on node, you must polyfill it.
+We are using the  to manage subscriptions.  In order for this libary to run on node, you must polyfill it.
 
 1: `npm install -s cometd-nodejs-client`
 2: Before you attempt to connect your client, run:
