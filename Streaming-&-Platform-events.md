@@ -17,7 +17,7 @@ The `Streaming` class has two "subscribe" methods for listening to push topics:
   // sObject mapping
   await stream.subscribeToTopicMapped(
       Account,                      // generated SObject static
-      'mytopic',                    // topic name to subscribe to
+      'MyTopic',                    // topic name to subscribe to
       e => {                        // on event callback
           let acc = e.data.sObject;
           console.log(acc.name);
@@ -29,7 +29,7 @@ The `Streaming` class has two "subscribe" methods for listening to push topics:
 
 ``` typescript
         topic = new PushTopic({
-            name: 'MyTopic,
+            name: 'MyTopic',
             notifyForOperationCreate: true,
             description: 'for unit test',
             apiVersion: DEFAULT_CONFIG.version,
