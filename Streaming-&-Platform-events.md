@@ -45,7 +45,9 @@ await topic.insert();
 ```
 
 ## Platform Events
-Platform events work similar to `PushTopics` but instead you will can listen using `subscribeToEvent<T>`. Automatic mapping to a Platform event object is not yet supported, but in the meantime you can define the resulting type via the `<T>` parameterized interface.
+Platform events work similar to `PushTopics` but instead you listen using `subscribeToEvent<T>`. 
+
+Automatic mapping to a Platform event generated object is not yet supported (coming soon), but in the meantime you can define the resulting type via the `<T>` parameterized interface.
 
 
 ## Disconnect / Unsubscribing
@@ -54,9 +56,9 @@ It is important to call `disconnect()` or `unsubscribe` with you are done:
 
 ``` typescript
 await stream.unsubscribe('MyTopic', 'topic'); //unsubscribes from `/topic/MyTopic`
+await stream.unsubscribe('MyEvent__e', 'event'); //unsubscribes from `/event/MyEvent__e`
 await stream.disconnect();                    //unsubscribes from all open subscriptions and closes client connection
 ```
-
 
 ## Using with Node
 
