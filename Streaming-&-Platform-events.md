@@ -10,7 +10,7 @@ The `Streaming` class has two "subscribe" methods for listening to push topics:
 
 [Live Code Playground](https://stackblitz.com/edit/ts-force-playground-1skajj?file=index.ts)
 
-```
+``` typescript
   let stream = new Streaming();
   await stream.connect();
 
