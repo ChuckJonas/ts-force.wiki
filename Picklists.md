@@ -3,6 +3,8 @@
 ## Configuration
 As of version `2.1.1`, `ts-force` now supports typed pick-list fields.  
 
+**NOTE: You must use typescript > 3.4.x to use classes generated with picklists!**
+
 To enable generation of picklist enums, add `"generatePicklists": true` to your configuration json.
 
 When `generatePicklists=true`, you can also choose to force pick-list fields to be typed to the generated enums via the `enforcePicklistValues` configuration:
