@@ -64,6 +64,5 @@ await stream.disconnect();                    //unsubscribes from all open subsc
 
 We are using the  to manage subscriptions.  In order for this libary to run on node, you must polyfill it.
 
-1: `npm install -s cometd-nodejs-client`
-2: Before you attempt to connect your client, run:
-`require('cometd-nodejs-client').adapt();`
+1. `npm install -s cometd-nodejs-client`
+2. Before you attempt to connect your client, run: `require('cometd-nodejs-client').adapt();`
